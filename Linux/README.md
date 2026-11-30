@@ -9,7 +9,7 @@ My Linux learning notes, commands, and practical exercises.
 - [x] File management (cp, mv, rm)
 - [x] Linux permissions (chmod)
 - [x] Users and groups
-- [ ] Process management
+- [x] Process management
 - [ ] Networking commands
 - [ ] System logs
 - [ ] Basic Linux security
@@ -29,7 +29,6 @@ My Linux learning notes, commands, and practical exercises.
 
 ## Upcoming Practice
 
-- Process management.
 - Networking commands.
 - System logs.
 - Basic Linux security.
