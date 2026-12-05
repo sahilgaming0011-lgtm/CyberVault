@@ -23,7 +23,7 @@ Examples:
 - `cd ..`
 - `cd ~`
 
-## 3. File Management Commands
+## 2. File Management Commands
 
 ### cp
 Purpose: Copies files.
@@ -39,14 +39,14 @@ Example: `rm backup.txt`
 
 Warning: Always verify the file path before using rm.
 
-## Practical Exercise Completed
+## File Management Exercise
 
 - [x] Created a sample file.
 - [x] Copied a file using cp.
 - [x] Renamed a file using mv.
 - [x] Removed a file using rm.
 
-## 4. Process Management Commands
+## 3. Process Management Commands
 
 ### ps
 Purpose: Displays processes running in the current terminal session.
@@ -89,7 +89,7 @@ Example: `kill 1383`
 
 Warning: Always try normal termination with `kill PID` before using `kill -9 PID`.
 
-## Practical Exercise Completed
+## Process Management Exercise
 
 - [x] Viewed processes using ps.
 - [x] Viewed all processes using ps aux.
